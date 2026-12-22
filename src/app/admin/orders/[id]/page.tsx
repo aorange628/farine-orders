@@ -326,36 +326,6 @@ function formatQuantityWithUnit(quantity: number, unit: string): string {
 
           <div className="bg-white rounded-lg shadow-md p-6">
             <h2 className="text-xl font-bold text-gray-900 mb-4">
-              Commentaires
-            </h2>
-            <div className="space-y-4">
-              <div>
-                <label className="block text-sm font-medium text-gray-700 mb-2">
-                  Commentaire client
-                </label>
-                <div className="whitespace-pre-line px-4 py-3 border border-gray-300 rounded-lg bg-gray-50 min-h-[76px] text-gray-800">
-                  {formData.customer_comment || <span className="text-gray-400 italic">Aucun commentaire</span>}
-                </div>
-              </div>
-              <div>
-                <label className="block text-sm font-medium text-gray-700 mb-2">
-                  Commentaire FARINE (interne)
-                </label>
-                <textarea
-                  value={formData.farine_comment}
-                  onChange={(e) =>
-                    setFormData({ ...formData, farine_comment: e.target.value })
-                  }
-                  rows={3}
-                  className="resize-none"
-                  placeholder="Notes internes pour cette commande..."
-                />
-              </div>
-            </div>
-          </div>
-
-          <div className="bg-white rounded-lg shadow-md p-6">
-            <h2 className="text-xl font-bold text-gray-900 mb-4">
               Produits commandés
             </h2>
             <div className="overflow-x-auto">
@@ -404,6 +374,36 @@ function formatQuantityWithUnit(quantity: number, unit: string): string {
                   </tr>
                 </tbody>
               </table>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-lg shadow-md p-6">
+            <h2 className="text-xl font-bold text-gray-900 mb-4">
+              Commentaires
+            </h2>
+            <div className="space-y-4">
+              <div>
+                <label className="block text-sm font-medium text-gray-700 mb-2">
+                  Commentaire client
+                </label>
+                <div className="whitespace-pre-line px-4 py-3 border border-gray-300 rounded-lg bg-gray-50 min-h-[76px] text-gray-800">
+                  {formData.customer_comment || <span className="text-gray-400 italic">Aucun commentaire</span>}
+                </div>
+              </div>
+              <div>
+                <label className="block text-sm font-medium text-gray-700 mb-2">
+                  Commentaire FARINE (interne)
+                </label>
+                <textarea
+                  value={formData.farine_comment}
+                  onChange={(e) =>
+                    setFormData({ ...formData, farine_comment: e.target.value })
+                  }
+                  rows={3}
+                  className="resize-none"
+                  placeholder="Notes internes pour cette commande..."
+                />
+              </div>
             </div>
           </div>
         </div>
